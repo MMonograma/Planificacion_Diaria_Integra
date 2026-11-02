@@ -179,9 +179,9 @@
   <h1>Registro Diario · <span class="integra">Proyecto Integra</span></h1>
   <p class="rdi-sub">Fuente oficial de seguimiento. Documento vivo: cada nueva jornada se agrega respetando la misma estructura.</p>
   <div class="rdi-meta">
-    <div class="m"><span class="k">Jornadas</span><span class="v">74</span></div>
+    <div class="m"><span class="k">Jornadas</span><span class="v">84</span></div>
     <div class="m"><span class="k">Desde</span><span class="v">01/07/2026</span></div>
-    <div class="m"><span class="k">Hasta</span><span class="v">16/10/2026</span></div>
+    <div class="m"><span class="k">Hasta</span><span class="v">30/10/2026</span></div>
     <div class="m"><span class="k">Meses</span><span class="v">4</span></div>
   </div>
   <p class="rdi-fuentes"><strong style="color:#9fd0f0">Fuentes integradas:</strong> Google Drive (Carpeta Compartida Gonza-Marie) · Odoo (proyectos UAT Expedientes, Integra - Personal, UAT Personal; canales INTEGRA [Interno Sistemas], [Expedientes], [Personal], [Senior], [Sueldos]).</p>
@@ -3505,7 +3505,7 @@
     <section class="mes open" id="m-2026-10" data-mes="Octubre 2026">
       <button class="mes-cab" aria-expanded="true" onclick="toggleMes(this)">
         <span class="mes-nombre">Octubre 2026</span>
-        <span class="mes-count">11 jornadas</span>
+        <span class="mes-count">21 jornadas</span>
         <span class="mes-chev" aria-hidden="true">⌄</span>
       </button>
       <div class="mes-cuerpo">
@@ -4203,6 +4203,416 @@
             <div class="sec sec-obs">
               <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
               <div class="sec-cont"><p>Contradicción de ids en Jefatura de Policía: la definición indicaba conservar el id 1779 y ocultar el 2253; en el 231 el organismo general es el id 920 (fusionado el 14/10), y Desarrollo consolidó sobre ese. Hipótesis: los ids corresponden a otra base (test-integra).</p><p>Diferencia sobre Canal 3: el informe del 14/10 pedía dar de baja en “Canal 3” las cuentas 10.267/6 y 15.226/8; la definición del 16/10 indica pasarlas a “Dirección de Canal 3” sin baja. Lo aplicado ocultó las 2 copias de 10.267/6 y no menciona la 15.226/8: a verificar.</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-19" data-fecha="19/10/2026" data-buscar="organismos cuentas estructura tdec aplicar_renombres_y_descripciones_tdec diagnostico_estructura_tdec 149 49 454 reunion autoridades jefas coordinadoras analistas funcionales retest intimacion 139 ministerio publico 441.377/6 77157 77158 parte 908 3022 778 779 fernando aguilera matias grassi tomas montero leandro">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">19<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Organismos y Cuentas · Estructura TDEC · Partes Diarios</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Catálogos de Organismos y Cuentas (normalización contra la Estructura TDEC, <code>#3022</code> · 51. El Área no limita ni valida los organismos ni las cuentas en el alta de Parte Diario) y Partes Diarios (seguimiento de pruebas y retest).</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Participamos de la reunión con autoridades, jefas y coordinadoras de Sala sobre el avance de las pruebas. Las jefas y coordinadoras informaron que hacía dos semanas que no probaban Partes Diarios porque no se les había confirmado que siguieran. Quedó definido que los desarrolladores se involucran en el análisis funcional de los procesos y que los analistas funcionales prueban junto con el desarrollador cada tarea pedida y dan el OK de que está terminada.</p><p>Desde Desarrollo preparamos, mergeamos y desplegamos al 231 <code>aplicar_renombres_y_descripciones_tdec</code> (PR <code>#778</code> / <code>#779</code>): 149 renombres de organismo y 49 descripciones de cuenta detectados por el diagnóstico. Excluye lo que necesita decisión y deja sin tocar los 454 organismos que sobran. También corregimos un bug del diagnóstico: un destino ambiguo se confundía con uno limpio.</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Realizamos un re-test de Partes Diarios que incluyó la intimación 139 (Exp. <code>77157</code>, Ministerio Público, cuenta 441.377/6, Deuda Flotante) y el Exp. <code>77158</code> (cuenta principal, parte 908). Fecha y casos informados el 23/10; no consta el detalle del resultado en las fuentes de la jornada.</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p>Parte cosmética de la depuración de <code>#3022</code> · 51. El Área no limita ni valida los organismos ni las cuentas en el alta de Parte Diario: comando disponible en el 231 (PR <code>#779</code>).</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p>Correr la aplicación de renombres y descripciones en el 231.</p><p>Definir qué se hace con los 454 organismos que no figuran en la tabla.</p><p>Probar cada tarea junto con el desarrollador, según lo definido en la reunión.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>La reunión consta por el resumen interno de Desarrollo publicado el 20/10; el dato no pudo contrastarse con un acta.</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada. Fuera de esa carpeta, el Drive de Análisis Funcional registra el PDF <code>Partes_Diarios_problemas_y_soluciones_28-09_al_19-10-2026</code>; no se usó su contenido.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-20" data-fecha="20/10/2026" data-buscar="organismos cuentas estructura tdec depuracion res 18/2019 148 59 149 49 dashboard reporte semanal autoridades plan retest partes diarios 3021 3022 778 779 matias grassi tomas montero fernando aguilera">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">20<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Organismos y Cuentas · Estructura TDEC · Seguimiento</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Catálogos de Organismos y Cuentas (cierre de <code>#3022</code> · 51. El Área no limita ni valida los organismos ni las cuentas en el alta de Parte Diario) y seguimiento del proyecto.</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Desde Desarrollo comunicamos cerrada la depuración de organismos y cuentas contra la tabla “Estructura TDEC – Grupos de cuentas”, con los últimos nombres de organismo y descripciones de cuenta corregidos. <code>#3022</code> pasó a Hecho en Odoo.</p><p>Desde Desarrollo compartimos el borrador de un dashboard semanal para las autoridades, armado con tareas de Odoo y pull requests, a entregar cada lunes.</p><p>En Análisis Funcional preparamos el plan de retest de Partes Diarios (<code>plan_retest_partes_diarios_antigravity_20-10-2026</code>).</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p>Depuración de nombres y descripciones de <code>#3022</code> · 51. El Área no limita ni valida los organismos ni las cuentas en el alta de Parte Diario, comunicada como resuelta (PR <code>#778</code> / <code>#779</code>).</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p>Ejecutar el retest de Partes Diarios con los organismos y cuentas ya depurados.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>Diferencia de cifras: el PR indica 149 renombres y 49 descripciones; el comentario de cierre en Odoo y el resumen semanal del 23/10 indican 148 y 59. Las fuentes no aclaran cuál es el valor final de la corrida.</p><p>Resumen semanal del 23/10: atribuye la depuración al PR <code>#779</code>; el comentario de cierre cita <code>#778</code>. Según los mensajes del 19/10, <code>#778</code> es la rama y <code>#779</code> el merge.</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-21" data-fecha="21/10/2026" data-buscar="partes diarios retest nuevo parte estructura tdec anexo vii res 18/2019 rinde parte diario deuda flotante esperados carga por rango recalculo 1902 feriados 2027 tipos de anexo administradores funcionales isla a isla b isla c 3021 3022 2849 3012 2854 3027 3008 3030 2865 2924 2846 2874 3017 2883 2882 2866 3020 2921 3028 gonzalo moreira matias grassi tomas montero leandro">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">21<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Partes Diarios · Organismos y Cuentas · Estructura TDEC · Esperados</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Partes Diarios (alta, carga por rango, numeración, anexos y Esperados) y Catálogos de Organismos y Cuentas (criterio Estructura TDEC).</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Probamos <code>#3021</code> · 50. Organismos y cuentas de Parte Diario según “ESTRUCTURA TDEC – Grupos de cuentas” y lo reportamos: el alta traía 8 organismos y 26 cuentas, cuando la tabla tiene 678 cuentas. Aclaramos el criterio: el Anexo VII queda de lado, el cambio es global y manda la tabla (Área → sus organismos; Organismo → sus cuentas, rindan parte diario o no).</p><p>Desde Desarrollo señalamos que <code>#2849</code> · 6. Filtro por Área/Sala en el listado de Partes Diarios (reabierta el 24/09) pedía lo contrario, y cruzamos lo pedido por isla contra el Anexo VII. En Análisis Funcional confirmamos por escrito el cambio de criterio: corresponde sacar la restricción de “rinde parte diario”.</p><p>Definimos que las cuentas separadas de Deuda Flotante (<code>#3012</code> · 41. Deuda Flotante debe ser anexo de la cuenta, no una cuenta aparte) quedan por el momento como están. Los Esperados en cuentas de Deuda Flotante y en cuentas de baja se reportan aparte.</p><p>Abrimos el canal “Administradores Funcionales” para los informes de prueba y preparamos los checklists de retest en PDF.</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Retest de 15 subtareas en test-integra.</p><p><strong>OK (9):</strong> <code>#3027</code> · 54. Fecha de ingreso obligatoria; <code>#3008</code> · 37. Ingreso no anterior a la fecha del parte; <code>#3030</code> · 57. Año de la fecha igual al campo Año; <code>#2865</code> · “Numero parte” y “Hasta” negativos; <code>#2924</code> · 35. Bloquear guardado sin obligatorios; <code>#2846</code> · 3. Fecha propia por parte en el rango; <code>#2874</code> · D. Fechas del rango debajo de Fecha parte; <code>#3017</code> · 46. Campos de fecha duplicados en el rango; <code>#2883</code> · Fechas consecutivas y hábiles en el rango.</p><p><strong>Parcial (5):</strong> <code>#2854</code> · 11. Catálogo de Tipos de Anexo; <code>#2882</code> · No permitir fechas futuras; <code>#2866</code> · “Numero parte” y “Hasta” separados; <code>#3020</code> · 49. Carga por rango y Esperados; <code>#2921</code> · 32. Fechas automáticas del rango.</p><p><strong>Falla (1):</strong> <code>#3012</code> · 41. Deuda Flotante como anexo.</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p><code>#3021</code> · 50: en el alta faltaban cuentas y organismos. Isla D solo traía IPAV; Establecimientos Educativos, 1 organismo de 483; las Islas A, B y C, Establecimientos Asistenciales y Comisiones de Fomento mostraban los mismos 8 organismos sin filtrar.</p><p><code>#3012</code> · 41: quedan 9 cuentas de Deuda Flotante vigentes (unos 1.270 partes). Reciben Esperados todos los días, y también las cuentas de baja 10.267/6 (Canal 3), 52.713/8 (Casa de La Pampa) y 18.444/1 (Poder Legislativo). 13 Esperados de Molas tienen fecha de 1902.</p><p><code>#2921</code> · 32: el recálculo del rango no aplica las validaciones del formulario. Dejó fechas futuras en los partes 9952 y 9953, movió un Conformado y dejó el ingreso anterior a la fecha. Cambiar el N° del primero corta la cadena, y 1902 aparece un instante al tipear el año.</p><p><code>#3020</code> · 49: un segundo rango sobre las mismas fechas duplica sin avisar (5131–5133 y 5134–5136 en Vialidad 416/3), y al mover un parte a un día con Esperado el Esperado no se absorbe.</p><p><code>#2854</code> · 11: siguen en el catálogo “a”, “bis” y “Fuera de Balance Deuda Flotant”; posible duplicado “Bis Deuda Flotante” / “Deuda Flotante Bis”; el orden pone Bis 10 antes que Bis 2.</p><p><code>#2883</code>: el catálogo de feriados termina el 31/12/2026, por lo que el 01/01/2027 se toma como hábil. <code>#2882</code>: quedan 4 partes viejos con fecha futura.</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p><code>#3028</code> · 55. Partes Esperados sin vencimiento de presentación: no pasan a Vencido ni se pueden intimar. Desde Desarrollo comunicamos que estaba resuelto en el 231 desde el 16/10 (3510 Esperados recalculados) y la cerramos en Odoo.</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p>Sacar el filtro “rinde parte diario” del alta, ya confirmado.</p><p>Reportar en subtareas los Esperados en cuentas de baja y de Deuda Flotante.</p><p>Revisar por separado Habilitación de Obras Públicas, que no se ve aunque figura en el Anexo VII.</p><p>Definir quién carga los feriados de 2027.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>Hallazgo a contrastar: el 21/10 los Esperados con fecha futura se informaron como error; el 22/10 se aclaró que el generador arma el mes completo.</p><p>Adjuntos del día: capturas de las Islas A, B y C en <code>#3021</code>.</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada. Fuera de esa carpeta, el Drive de Análisis Funcional registra <code>checklist_retest_partes_diarios_21-10-2026</code> y <code>checklist_subtareas_partes_diarios_2843_21-10-2026</code>.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-22" data-fecha="22/10/2026" data-buscar="partes diarios retest alta rinde parte diario estructura tdec 1041 692 generar_partes_tentativos anular_tentativos_indebidos 1318 1313 esperados dobles deuda flotante anexo bis diagnostico_bis_repetidos combos buscador valorativo 77128 77129 77130 77131 77157 3077 2921 3020 2850 3022 2907 3016 3021 2844 2905 3015 3001 2870 2864 2922 2881 3014 2876 3029 3026 2867 2856 3031 2906 780 781 782 783 784 785 786 787 788 789 gonzalo moreira matias grassi tomas montero leandro">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">22<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Partes Diarios · Organismos y Cuentas · Esperados · Numeración</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Partes Diarios (alta, numeración, carga por rango, Esperados y anexo Bis) y Catálogos de Organismos y Cuentas.</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Desde Desarrollo mergeamos y desplegamos el PR <code>#781</code>: en el alta y el listado, Cuenta y Organismo muestran todo el universo vigente de la tabla, sin el filtro “rinde parte diario”. El alta pasó de 8 organismos y 26 cuentas a 1.041 y 692. El campo se mantiene para la generación de tentativos.</p><p>Reportamos el retest del 21 y 22/10: subtarea nueva <code>#3077</code> · 59. Combos con buscador (Área, Organismo, Cuenta): lo que se ve en pantalla no siempre es lo que se guarda, y comentarios en <code>#2921</code> · 32, <code>#3020</code> · 49, <code>#2850</code> · 7, <code>#3022</code> · 51, <code>#2907</code> · 21 y <code>#3016</code> · 45.</p><p>Desde Desarrollo desplegamos el generador de tentativos sin cuentas de baja ni de Deuda Flotante, y el comando <code>anular_tentativos_indebidos</code> (PR <code>#782</code> / <code>#783</code>). Al correrlo, 5 expedientes de intimación bloqueaban los 1.318 tentativos; los excluimos del borrado (PR <code>#784</code>) y consultamos cómo proceder con las 5 intimaciones.</p><p>Desde Desarrollo desplegamos el control de repetidos del anexo Bis por cuenta, con reinicio anual en Relatoría I y mensual en el resto (PR <code>#785</code> / <code>#786</code> / <code>#787</code>), y el bloqueo de parte duplicado por cuenta + anexo + fecha, con absorción y regeneración del Esperado al editar la fecha (PR <code>#788</code> / <code>#789</code>).</p><p>Desde Desarrollo relevamos los Bis repetidos ya cargados (13 grupos) y compartimos una hoja para que se decida cada caso.</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Retest en test-integra. Consolidado del 21 y 22/10: 35 tareas, <strong>20 OK, 13 parciales y 2 con falla</strong>.</p><p><strong>OK del 22/10:</strong> <code>#2844</code> · 1. Cuenta habilitada para rendir Parte Diario (*); <code>#2864</code> · Bloqueante: el campo Cuenta no persiste; <code>#2922</code> · 33. Etiqueta “Año”; <code>#2881</code> · Checkbox “Sin movimientos”; <code>#3014</code> · 43. Parte que abarca un período; <code>#2876</code> · F. Aviso de salto de numeración; <code>#3026</code> · 53. “Cargar” desde un Esperado; <code>#2867</code> · El generador de tentativos corre; <code>#2856</code> · 13. Distinción entre Esperado y cargado; <code>#3028</code> · 55. Esperados con vencimiento, Vencido e Intimar (Intimar no se ejecutó); <code>#3031</code> · 58. Esperado sin Conformar, Salida ni Pase.</p><p><strong>Parcial del 22/10:</strong> <code>#2905</code> · 19. Área obligatoria (*); <code>#3015</code> · 44. Catálogo del campo Área (*); <code>#3001</code> · 36. Relatorías y áreas sin organismos (*); <code>#2870</code> · Organismos sin cuenta en el alta (*); <code>#3016</code> · 45. “Guardar y cargar otro”; <code>#2907</code> · 21. Numeración; <code>#3029</code> · 56. Aviso de salto; <code>#2850</code> · 7. Generación de Esperados.</p><p><strong>Falla del 22/10:</strong> <code>#3022</code> · 51. El Área valida organismos y cuentas (*).</p><p>(*) Hay que volver a probarlas porque el PR <code>#781</code> se desplegó después de la prueba.</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p><strong><code>#3022</code> · 51 (grave):</strong> el servidor no valida que la cuenta sea del organismo. Se guardó Isla E + Vialidad + cuenta 441.063/0 de Molas (parte 62261), y ese parte absorbió el Esperado de Molas del 20/10.</p><p><code>#3077</code> · 59: en los combos con buscador, si se escribe y se sale sin hacer clic, se ve una cuenta y se guarda otra.</p><p><code>#2907</code> · 21: el anexo Bis no tenía control de número. <code>#3016</code> · 45: no se conserva el Anexo. <code>#3029</code> · 56: con dos huecos avisa solo el último.</p><p><code>#2850</code> · 7: días con dos Esperados para la misma cuenta; Esperados en cuentas sin la marca, de baja y de Deuda Flotante; Centeno 381.301/0 y Colonia Barón 121.966/7 sin Esperados; sin identificador de grupo.</p><p><code>#3015</code> · 44: el filtro Área del listado mira el área guardada en el parte; de 62.934 partes solo unos 1.900 la tienen. El pase pisa el Área. <code>#2870</code>: las 8 habilitaciones no aparecían en el alta (previo a <code>#781</code>).</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p><code>#3021</code> · 50. Organismos y cuentas según Estructura TDEC: filtro retirado (PR <code>#781</code>). Pasó a Hecho.</p><p><code>#2850</code> · 7. Tentativos: cuentas de baja y de Deuda Flotante excluidas (PR <code>#783</code> / <code>#784</code>). 1.313 tentativos indebidos anulados en el 231 según el resumen semanal.</p><p><code>#2907</code> · 21. Numeración: anexo Bis controlado por cuenta (PR <code>#786</code> / <code>#787</code>).</p><p><code>#3020</code> · 49. Bloqueo de duplicado por cuenta + anexo + fecha (PR <code>#789</code>).</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p>Repetir <code>#2844</code>, <code>#2905</code>, <code>#3015</code>, <code>#3001</code>, <code>#2870</code> y <code>#3022</code> tras el PR <code>#781</code>.</p><p>Definir qué hacer con las 5 intimaciones (Exp. 77128 a 77131 y 77157) y decidir los 13 grupos de Bis.</p><p>Desarrollar <code>#3077</code> · 59 y la validación en servidor de <code>#3022</code> · 51.</p><p>Corregir los typos de año en 2 partes de Lucio Molas.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>Cifras distintas del mismo día: los días con Esperado doble figuran como 127 y luego 178; las cuentas de baja con Esperados, como 10 y luego 12. No se aclara la causa.</p><p>Esperados futuros: se informaron como error el 21/10 y como “ya no hay” más temprano el 22/10; el consolidado del 22/10 indica que el generador arma el mes completo (1.180 de noviembre).</p><p><code>#2854</code> · 11 figura como Hecha en Odoo desde el 22/10, aunque el retest del 21/10 fue parcial. A verificar.</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-23" data-fecha="23/10/2026" data-buscar="partes diarios intimacion 141/2026 77159 cedula bis repetidos 13 grupos 5040 ipav produccion 232 habilitacion por modulo personal sueldos afiliado iss ce.si.da e-learning reuniones de los lunes valorativo 2853 2852 2845 2878 2915 2869 2848 2917 2918 2858 3011 790 791 792 793 flavia vargas mariela abrahan gonzalo moreira mariela sernaglia leandro matias grassi tomas montero fernando aguilera">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">23<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Partes Diarios · Intimaciones · Puesta a Producción · Sueldos · Personal</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Partes Diarios (ficha, Valorativo e intimación del no presentado), Puesta a Producción, Sueldos (Afiliado ISS) y Personal (capacitación e-learning).</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>En Análisis Funcional aclaramos que las 5 intimaciones son de prueba en test-integra y ninguna fue notificada, por lo que se borran con la limpieza, sin circuito de anulación. Desde Desarrollo preparamos el comando (rama del PR <code>#790</code>).</p><p>Decidimos los 13 grupos de Bis repetidos: 12 quedan válidos por su antigüedad, ya que no se pueden evaluar con las reglas de negocio actuales, y el del IPAV era una prueba de Sistemas y se borra.</p><p>Desde Desarrollo iniciamos la puesta a producción: servidor 232 listo; la base va tal cual del 231, sin re-migrar; habilitación por módulo con Personal y Sueldos encendidos (PR <code>#792</code> / <code>#793</code>). Queda identificada como v1.0.0 la primera salida a producción de esos dos módulos, con fecha 23/10.</p><p>Sueldos: el área confirmó que la 4ª columna del archivo de Ce.Si.Da. es el N° de Afiliado al ISS, y desde Desarrollo lo sumamos como filtro y dato en las vistas (PR <code>#791</code>).</p><p>Desde Desarrollo compartimos el plan e-learning de Personal, publicamos el resumen semanal y dejamos asentado que las reuniones de los lunes son el espacio formal para plantear bloqueos, con registro de temas, decisiones y compromisos.</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p><strong>OK:</strong> <code>#2853</code> · 10. Vista de detalle y acceso al Valorativo; <code>#2852</code> · 9. “Pedido de Prórroga” y “Conformar Parte”; <code>#2845</code> · 2. Vencimiento y prórroga; <code>#2878</code> · Botón “Conformado”; <code>#2915</code> · 26. Conformado; <code>#2917</code> · 28. Un Esperado que vence hoy no ofrece intimar.</p><p><strong>Parcial:</strong> <code>#2869</code> · Sin acceso al Informe Valorativo desde el Parte Diario.</p><p>Intimación de Parte Diario no presentado (<code>#2848</code> · 5, <code>#2917</code> · 28, <code>#2918</code> · 29 y <code>#2858</code> · 15): se generó la Intimación 141/2026 sobre el Esperado del 20/10, Ministerio Público, cuenta 441.377/6. El parte quedó “Intimado” y la cédula, accesible desde la ficha.</p><p><code>#3011</code> · 40. Cédula de intimación: comparadas las cédulas de las intimaciones 141, 127 y 137/2026 (prueba del 23/10, informada el 26/10). La fecha de emisión ya no cambia al consultarla.</p><p>Sueldos verificó Afiliado ISS con casos propios: correcto.</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p>La intimación generó el Exp. <code>77159/2026</code> y no debería generar expediente.</p><p>El motivo del rechazo queda en un toast que no se ve, y el botón “Intimar” se ofrece en cuentas sin responsable vigente (Poder Judicial 398/6).</p><p>La intimación no se encuentra por su número; la columna “Responsable” está vacía en las 13 intimaciones de Parte Diario; el mensaje dice “parte Parte None/2026”; hay un registro “11/None” con vencimiento 14/01/1970.</p><p><code>#3011</code> · 40: “Emitida… por” muestra a quien consulta y no a quien generó; el Esperado sale “N° —/2026”; el número de intimación aparece dos veces y el domicilio sale “--”.</p><p><code>#2869</code>: la ficha muestra el Valorativo del mes aunque el parte no esté incluido, y el listado no tiene columna Valorativo.</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p>Mergear y correr la anulación de las 5 intimaciones.</p><p>Desarrollar <code>#3077</code> · 59.</p><p>Repasar los comentarios abiertos en <code>#2921</code>, <code>#3020</code>, <code>#2850</code>, <code>#3022</code>, <code>#2907</code> y <code>#3016</code>.</p><p>Confirmar con Asesoría desde qué día se cuenta el plazo de la intimación.</p><p>Revisar el plan e-learning.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>Referencia distinta del grupo IPAV: el mensaje de decisión dice “Bis 5000” y la lista adjunta y Desarrollo dicen “Bis 5040”. Se toma 5040 por la lista detallada.</p><p>El mensaje con las sugerencias de la prueba de intimación está cortado en Odoo (“Se encuentra d…”).</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada. Fuera de esa carpeta, el Drive de Análisis Funcional registra <code>Integra_Pendientes_AdmFuncionales_23-10-2026</code> y <code>Contexto_Proyecto_Integra_23-10-2026</code>.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-26" data-fecha="26/10/2026" data-buscar="produccion 232 usuarios demo padron cambio de clave 2fa doble factor version 1.0.0 auditoria campanita pendientes novedades avisos sueldos ficha pestana por mes accesos por usuario jurisdiccion tribunal de cuentas e-learning videos intimaciones de prueba anular ci 794 795 796 797 798 799 800 802 803 804 805 806 807 808 809 2850 3011 flavia vargas mariela sernaglia tomas montero matias grassi fernando aguilera">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">26<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Puesta a Producción · Usuarios · Sueldos · Personal · Partes Diarios</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Puesta a Producción (usuarios, versión y home), Sueldos (ficha y accesos), Personal (e-learning) y Partes Diarios (limpieza de intimaciones de prueba).</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Desde Desarrollo completamos las 4 etapas de usuarios de producción: neutralizar usuarios demo (PR <code>#797</code>), crear usuarios desde el padrón (PR <code>#800</code> / <code>#806</code>), cambio de clave obligatorio (PR <code>#802</code>) y doble factor (PR <code>#803</code>). Todo queda acotado a producción.</p><p>Desde Desarrollo sumamos la versión visible (PR <code>#794</code>, del sábado 24/10, y <code>#796</code>), Auditoría transversal (PR <code>#799</code>), campanita acotada a módulos encendidos (PR <code>#804</code>), píldora de entorno y Novedades en el home (PR <code>#805</code>).</p><p>Sueldos: pasamos los accesos a jurisdicción a individuales y Tribunal de Cuentas volvió a estar disponible (PR <code>#808</code> / <code>#809</code>).</p><p>Desde Desarrollo anulamos en el 231 las 5 intimaciones de prueba autorizadas (PR <code>#798</code>, Exp. 77128 a 77131 y 77157).</p><p>En Análisis Funcional enviamos la devolución del plan e-learning de Personal: correcciones al guion del piloto, videos faltantes (“Firmar y autorizar”, “Leer el Tablero”, “Mi Asistencia”), publicación desde “Ayuda” en la plataforma y logos del Tribunal.</p><p>Definimos que la intimación de Parte Diario no genera expediente, a diferencia de las intimaciones de expedientes.</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p><code>#3011</code> · 40. Cédula de intimación: enviamos el resultado de la prueba del 23/10 (ver esa jornada).</p><p>Sueldos verificó que el filtro de afiliado funciona y que “Análisis por Empleado” quedó bien tras la corrección.</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p>Desde Desarrollo detectamos que los tests de <code>main</code> quedaron en rojo tras el PR <code>#795</code>; se corrigió en el PR <code>#807</code>.</p><p>Desde Desarrollo detectamos que “Mis pendientes” contaba cerca de 17.000 pendientes de Juicio de Cuentas con el módulo apagado.</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p>Sueldos (Flavia): cambió la vista de la ficha; al consultar un período, los meses de un mismo cargo aparecían como legajos o pestañas separadas. Confirmado y corregido en el día. Pidió el mismo criterio en “Análisis por Concepto” y “Detalle de Liquidación”.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p>Ficha de Sueldos: una pestaña por cargo, no por mes (PR <code>#795</code>).</p><p>“Mis pendientes” respeta los módulos encendidos (PR <code>#804</code>).</p><p>Tests de <code>main</code> en verde (PR <code>#807</code>).</p><p>Remanente de <code>#2850</code> · 7: 5 intimaciones de prueba anuladas (PR <code>#798</code>).</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p>Bajar los cambios a producción (232) y correr los comandos de usuarios.</p><p>Validar el doble factor en UAT forzando el flag.</p><p>Revisar “Análisis por Concepto” y “Detalle de Liquidación” según lo pedido por Sueldos.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>El PR <code>#790</code> nunca se abrió en el repositorio de destino, por lo que no disparó los tests; se abrió de nuevo como <code>#798</code>.</p><p>El merge de <code>#809</code> ocurrió a las 22:23 ART del 26/10 (Odoo lo guarda como 27/10 en UTC).</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-27" data-fecha="27/10/2026" data-buscar="sueldos analisis por concepto actividad critica agentes septiembre 2026 rol administrar accesos nginx 413 entorno pruebas skin favicon personal cancelar solicitud video licencia piloto subtareas comentarios esperados 2850 2907 3020 3077 2921 3022 3016 801 810 811 812 813 814 815 flavia vargas mariela sernaglia leandro matias grassi tomas montero fernando aguilera">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">27<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Sueldos · Partes Diarios · Personal · Puesta a Producción</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Sueldos (Análisis por Concepto y accesos), Partes Diarios (estado de tarjetas), Personal (cancelación y video piloto) y Puesta a Producción.</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Acordamos que lo próximo de Partes Diarios se carga como subtareas y no como comentarios en tarjeta, para mayor orden.</p><p>Desde Desarrollo informamos el estado: <code>#2850</code> · 7 cerrada; <code>#2907</code> · 21 resuelta, con el comando del 20 Bis listo para correr; <code>#3020</code> · 49 parcial. <code>#2921</code> · 32, <code>#3022</code> · 51 y <code>#3016</code> · 45 quedaron para responder.</p><p>Sueldos: septiembre 2026 quedó cargado; creamos el rol “Sueldos — Administrar accesos” para jefas y coordinadoras (PR <code>#810</code>). En producción ya no habrá usuarios genéricos.</p><p>Personal: respondimos la devolución del e-learning, sumamos los 3 videos al plan y habilitamos que el agente cancele su solicitud pendiente (PR <code>#815</code>). Compartimos el primer video piloto de licencias.</p><p>Desde Desarrollo reforzamos la marca visual del entorno de pruebas para no confundirlo con producción (PR <code>#813</code> / <code>#814</code>).</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Según los PR del 28/10, el retest de Análisis Funcional del 26–27/10 originó las subtareas de cédula e intimación; no consta otro detalle de ejecución en la jornada.</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p>Desde Desarrollo detectamos un error 413 de nginx en producción al cargar los 4 archivos de Sueldos (unos 42 MB contra un tope de 25). Corregido en el PR <code>#811</code>.</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p>Sueldos (Flavia): el módulo no estaba disponible para el usuario de prueba, por el cambio a accesos por persona.</p><p>Sueldos (Flavia): en “Análisis por Concepto”, con varios meses, cada agente se repetía por mes y el recuento salía inflado.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p>Permiso del usuario “sueldos” restablecido en pruebas.</p><p>“Análisis por Concepto” agrupa por agente (PR <code>#812</code>). Falta validarlo con la consulta real del área.</p><p><code>#2850</code> · 7. Generador de Esperados: cuentas de baja y de Deuda Flotante, cerrada.</p><p><code>#2907</code> · 21. Numeración: anexo Bis por cuenta, resuelta.</p><p><code>#3077</code> · 59. Combos con buscador: comunicada como resuelta (PR <code>#801</code>, mergeado el 28/10).</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p><code>#3020</code> · 49: absorber el Esperado al cambiar la fecha de un parte y regenerarlo en el día que queda vacío.</p><p>Correr el comando del 20 Bis en el 231 y confirmar.</p><p>Cargar las subtareas nuevas de Partes Diarios.</p><p>Correr <code>migrate</code> para el rol de Sueldos en el 231.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>Contradicción en <code>#3020</code> · 49: el PR <code>#789</code> (22/10) y el resumen semanal del 23/10 indican que al editar la fecha el Esperado se reacomoda solo; el estado del 27/10 y el resumen del 30/10 lo informan como pendiente. A verificar en el retest.</p><p><code>#2850</code> · 7 se informó cerrada, pero las fuentes no mencionan los demás hallazgos del 22/10 (Esperados dobles, cuentas sin la marca, identificador de grupo). A verificar.</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-28" data-fecha="28/10/2026" data-buscar="partes diarios intimacion cedula sin expediente esperado responsable modal toast plazo 24 horas habiles migrate backfill sub-6 sueldos ficha rango usuarios inicial apellido duplicados 3174 3175 3176 3177 3178 3179 3180 3181 3182 3183 3184 2921 3016 3022 3077 2862 801 816 817 818 819 820 821 822 823 824 825 826 827 alejandra mateos mariela abrahan leandro matias grassi tomas montero fernando aguilera gonzalo moreira">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">28<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Partes Diarios · Intimaciones · Cédulas · Sueldos · Usuarios de Producción</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Partes Diarios (intimación, cédula, carga por rango y validaciones del alta), Sueldos (ficha por rango) y Usuarios de Producción.</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Del re-test de Análisis Funcional cargamos 11 subtareas nuevas en <code>#2843</code> · Partes Diarios — Regularización y completitud funcional, asignadas a Desarrollo para delegar (ver errores).</p><p>Definimos el circuito de la intimación de Parte Diario: genera solo la cédula; si el parte se presenta a tiempo, se carga normal; si no, se estudia en la mensual, y el expediente se genera recién si se decide multa, cargo o advertencia. La referencia es el N° de cédula. Plazo: 24 horas hábiles desde la notificación; la cédula muestra el plazo, no el vencimiento.</p><p>Desde Desarrollo desplegamos al 231 los PR <code>#801</code>, <code>#816</code>, <code>#817</code>, <code>#818</code>, <code>#822</code>, <code>#823</code> y <code>#825</code>, y corrimos <code>migrate</code> y el backfill: 10 intimaciones de Parte Diario viejas migradas y con responsable completado. Quedó disponible para retest.</p><p>Sueldos: la ficha respeta el rango elegido, con cartel fijo y “Ver historial completo” (PR <code>#819</code> / <code>#820</code>). Producción: usuario = inicial + apellido, y comando para consolidar duplicados (PR <code>#826</code> / <code>#827</code>).</p><p>Desde Desarrollo consultamos por <code>#2862</code> · SUB-6. El plazo de rendición no siempre corre desde la fecha de cobro, sin definición desde el 09/09. En Análisis Funcional aclaramos que quedó sin responder por el cambio a la metodología de temáticas pedidas por la Sala.</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Sin pruebas funcionales ejecutadas informadas para esta fecha. Las subtareas cargadas surgen del re-test previo (26–27/10 según los PR).</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p><code>#3174</code> · 60. Intimación de Parte Diario: generar solo la cédula, sin expediente.</p><p><code>#3175</code> · 61. Avisos de rechazo y de error en ventana modal en todo Integra.</p><p><code>#3176</code> · 62. Intimar sin responsable vigente: advertir al hacer clic e intimar por lote solo los válidos.</p><p><code>#3177</code> · 63. Cédula de Parte Diario: «Emitida… por» debe mostrar el nombre del agente que la generó.</p><p><code>#3178</code> · 64. Parte Esperado sin número: identificarlo por fecha, anexo y cuenta en la cédula y en el mensaje de confirmación.</p><p><code>#3179</code> · 65. Cédula de intimación de Parte Diario: mostrar solo el número de cédula y texto propio.</p><p><code>#3180</code> · 66. Intimación de Parte Diario: plazo de 24 horas hábiles desde la notificación.</p><p><code>#3181</code> · 67. Intimación de Parte Diario: guardar y mostrar el responsable intimado.</p><p><code>#3182</code> · 68. Intimación sin domicilio electrónico: avisar y notificar por vía física al domicilio legal.</p><p><code>#3183</code> · 69. Listado de Intimaciones de Parte Diario: mostrar y buscar por número de cédula.</p><p><code>#3184</code> · 70. Parte Esperado: no mostrar estados de un parte presentado.</p><p>Desde Desarrollo detectamos que el CI se rompía en todas las ramas por pytest 9; se fijó <code>pytest&lt;9</code> en el PR <code>#819</code>. Al alinear usuarios aparecieron 9 agentes con dos cuentas (PR <code>#827</code>).</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p>Sueldos (Alejandra Mateos): en “Análisis por Concepto”, al entrar a un agente, la ficha mostraba meses fuera del rango elegido. Corregido en el día.</p><p>Sueldos (Mariela Abrahan): un concepto de Actividad Crítica no aparecía en todo el rango; el área lo desestimó porque la agente tenía dos legajos.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p><code>#3174</code> · 60, <code>#3178</code> · 64, <code>#3180</code> · 66, <code>#3181</code> · 67 y <code>#3183</code> · 69 (PR <code>#825</code>); <code>#3184</code> · 70 comunicada con el PR <code>#821</code>.</p><p><code>#3175</code> · 61 (PR <code>#823</code>) y <code>#3176</code> · 62 (resuelta con el mismo modal).</p><p><code>#3177</code> · 63 y la parte estructural de <code>#3179</code> · 65 (PR <code>#822</code>).</p><p><code>#2921</code> · 32. Carga por rango (PR <code>#816</code>); <code>#3016</code> · 45. “Guardar y cargar otro” (PR <code>#817</code>); <code>#3022</code> · 51. Validación Área-Organismo-Cuenta en servidor (PR <code>#818</code>); <code>#3077</code> · 59. Combos con buscador (PR <code>#801</code>).</p><p>Sueldos: ficha acotada al rango (PR <code>#819</code> / <code>#820</code>).</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p>Probar lo solucionado en el 231.</p><p>Definir el texto de la cédula de Parte Diario (<code>#3179</code> · 65).</p><p>Confirmar si el domicilio legal está cargado para todos los responsables (<code>#3182</code> · 68).</p><p>Confirmar los dos puntos de <code>#3175</code> · 61 (a dónde vuelve tras el rechazo y detalle del lote).</p><p>Resolver el PR <code>#824</code>, duplicado de <code>#823</code>. Definir si <code>#2862</code> se cierra.</p><p>Bajar los cambios de Sueldos y usuarios a producción.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>El PR <code>#821</code> se cerró como redundante y quedó mergeado <code>#825</code>, pero los comentarios de “Resuelto” citan <code>#821</code>. La descripción de <code>#825</code> no menciona <code>#3184</code> · 70: a verificar en el retest.</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-29" data-fecha="29/10/2026" data-buscar="partes diarios retest modal toast htmx cedula emitida por combos buscador domicilio legal migracion personal legajo digital pdf dump sueldos analisis por empleado conceptos duplicados cuota alimentaria fonavi 3077 3175 3177 3182 828 829 824 flavia vargas monica mataloni leandro gonzalo moreira tomas montero fernando aguilera matias grassi">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">29<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Partes Diarios · Sueldos · Migración de Personal</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Partes Diarios (retest de lo solucionado), Sueldos (reportes) y Migración de Personal (análisis previo).</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Respondimos las consultas de Desarrollo. En <code>#3175</code> · 61, tras el rechazo se mantiene la apertura de la ficha del parte y se acepta el detalle del lote. En <code>#3182</code> · 68, el domicilio legal existe para todos los responsables, pero no se puede asegurar que esté cargado: proponemos una opción para que un admin o una persona de jerarquía lo agregue.</p><p>Desde Desarrollo iniciamos el análisis de la migración de Personal a partir de un dump de la base actual, y compartimos un documento para revisar.</p><p>Desde Desarrollo desplegamos los PR <code>#828</code> (Sueldos) y <code>#829</code> (modal para errores por HTMX).</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p><code>#3077</code> · 59. Combos con buscador: probada en conjunto por Desarrollo y Análisis Funcional. Resuelta.</p><p><code>#3177</code> · 63. Cédula «Emitida… por»: la cédula muestra correctamente el nombre de quien la emitió. OK.</p><p><code>#3175</code> · 61. Modal de rechazos: la ventana existe en la página y el archivo descargado es la versión nueva, pero el rechazo de la intimación seguía como toast. Se descartó caché. Falla, corregida luego con el PR <code>#829</code>; queda repetir la prueba.</p><p>Sueldos (Flavia) verificó la ficha por empleado tras el PR <code>#828</code>: correcto.</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p><code>#3175</code> · 61: el rechazo de la intimación seguía saliendo como toast. Causa confirmada por Desarrollo: los errores que llegan por HTMX no pasaban por el modal.</p><p>Migración de Personal: desde Desarrollo detectamos que el legajo digital solo guarda links a PDF del servidor viejo (91 de documentación y 91 de títulos). Si ese servidor se apaga, se pierde el legajo; hay que copiar los archivos.</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p>Sueldos (Flavia): en “Análisis por Empleado”, la ficha no tomaba el período y traía todos los meses.</p><p>Sueldos (Mónica Mataloni): conceptos repetidos en el selector (Cuota Alimentaria, FO.NA.VI.); solo el primero traía resultados.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p><code>#3175</code> · 61: errores por HTMX en el modal (PR <code>#829</code>).</p><p><code>#3177</code> · 63 y <code>#3077</code> · 59: validadas y en estado Hecho.</p><p>Sueldos: ficha por empleado respeta el rango y conceptos unificados por nombre (PR <code>#828</code>). Flavia confirmó la ficha; no consta la confirmación de los conceptos.</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p>Repetir <code>#3175</code> · 61 con una cuenta sin responsable vigente.</p><p>Decidir el PR <code>#824</code>.</p><p>Migración de Personal: analizar el dump y copiar los PDF del legajo.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada.</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="jornada" id="j-2026-10-30" data-fecha="30/10/2026" data-buscar="partes diarios estructura tdec subsecretaria de salud publica 1191 mesa de entradas contaduria general deuda flotante esperado rango grupo sabado domingo salida domicilio electronico aviso de salto sub-6 intimacion masiva pnr responsables video e-learning logo 3185 3001 3022 2870 3021 3012 3077 3030 2866 2874 2921 3017 3029 3182 2862 2790 3006 2925 2926 2927 2928 2830 3024 830 831 832 mariela sernaglia gonzalo moreira leandro matias grassi tomas montero fernando aguilera">
+          <button class="j-cab" aria-expanded="false" onclick="toggleJornada(this)">
+            <span class="j-fecha">30<span class="j-sep">/</span>10<span class="j-sep">/</span><span class="j-yyyy">2026</span></span>
+            <span class="j-modline">Partes Diarios · Organismos y Cuentas · Notificaciones · Personal · Definiciones pendientes</span>
+            <span class="j-chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="j-cuerpo">
+            <div class="sec sec-modulos">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▣</span><h4>MÓDULOS DE INTEGRA INVOLUCRADOS</h4></div>
+              <div class="sec-cont"><p>Partes Diarios (organismos, carga por rango y Esperados), Notificaciones, Mesa de Entradas (organismo faltante), Personal (capacitación) y definiciones pendientes de otros circuitos.</p></div>
+            </div>
+            <div class="sec sec-activ">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">◆</span><h4>ACTIVIDADES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Cargamos <code>#3185</code> · 71. Volver a dar de alta «Subsecretaría de Salud Pública» (id 1191 del sistema actual) como organismo de la jurisdicción Ministerio de Salud. El origen es un error de interpretación en la depuración del 16/10.</p><p>Desde Desarrollo desplegamos el PR <code>#831</code> (no notificar por vía electrónica sin domicilio electrónico) y el PR <code>#832</code> (aviso con todos los huecos).</p><p>Desde Desarrollo pedimos definiciones: <code>#2790</code> · Intimación Masiva por PnR (prórrogas, una intimación por cuenta o por período, destino); <code>#3006</code> · PL 11. Responsables limpios + domicilio electrónico (dedup, bloqueo, saliente/entrante, correo de cortesía); y reiteramos <code>#2925</code>, <code>#2926</code>, <code>#2927</code> y <code>#2928</code> de Subsidios.</p><p><code>#2862</code> · SUB-6 se cerró por inactividad, con posibilidad de reapertura si el área confirma el pedido. <code>#2830</code> · SUB-3 y <code>#3024</code> · SUB-8 pasaron a Hecho en Odoo.</p><p>Personal: enviamos la devolución del video piloto (reflejar la pantalla real y los campos obligatorios) y el logo del Tribunal. Desde Desarrollo compartimos un documento de migración de Personal para revisar.</p><p>Desde Desarrollo publicamos el resumen semanal al 30/10.</p></div>
+            </div>
+            <div class="sec sec-pruebas">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✓</span><h4>PRUEBAS FUNCIONALES REALIZADAS</h4></div>
+              <div class="sec-cont"><p>Pruebas con usuario <code>relatormayor</code> del 30 y 31/10, comparadas contra la tabla Estructura TDEC: <code>#3001</code> · 36, <code>#3022</code> · 51, <code>#2870</code>, <code>#3021</code> · 50, <code>#3012</code> · 41 y <code>#3077</code> · 59. Lo no observado se informó OK.</p><p>Del 31/10: <code>#3030</code> · 57, <code>#2874</code> · D y <code>#3017</code> · 46 sin observaciones; <code>#2866</code> · “Numero parte” y “Hasta” separados, <strong>Falla</strong>; <code>#2921</code> · 32, <strong>Parcial</strong>: rechaza cambiar el N° del primero del rango, mover un Conformado, mover un parte con Salida y dejar ingreso anterior a la fecha.</p><p>Carga sobre Esperado (Poder Judicial 13.286/0): el parte tomó el lugar del Esperado, sin fila duplicada.</p></div>
+            </div>
+            <div class="sec sec-errdet">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▲</span><h4>ERRORES ENCONTRADOS DURANTE LAS PRUEBAS</h4></div>
+              <div class="sec-cont"><p><code>#3185</code> · 71: “Subsecretaría de Salud Pública” no aparece en Mesa de Entradas; se perdió al fusionar el 744 en el 713 el 16/10. Tiene 969 expedientes desde 2025, 963 sin cuenta.</p><p>El alta ofrece 12 organismos que no están en la tabla y sin cuentas. Tribunal de Cuentas tiene una cuenta vacía (id 1607). Contaduría General ofrece sus 6 cuentas en las Islas B y C.</p><p>Nombres distintos a la tabla: 5 organismos, 1 número de cuenta y 6 descripciones. La regla “si el área no tiene organismos, no filtrar” sigue en el script.</p><p><code>#3077</code> · 59: escribir solo “441.470/0” y salir vuelve a la cuenta anterior sin avisar.</p><p><code>#2921</code> · 32: los partes que toman un Esperado quedan en el grupo del Esperado, no en el del rango; por eso el recálculo choca contra su propio rango y se pudo cambiar el N° del 5217 a 5240. Se aceptan fechas en sábado y domingo. Tres mensajes de error no ayudan.</p><p><code>#2866</code>: “Numero parte” y “Hasta” siguen en diagonal.</p><p>Propuesta de mejora: el alta no avisa que el parte se carga sobre un Esperado, y la ficha no deja constancia.</p></div>
+            </div>
+            <div class="sec sec-errrep">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">●</span><h4>ERRORES REPORTADOS POR LOS AGENTES</h4></div>
+              <div class="sec-cont"><p class="vacio">Sin registros.</p></div>
+            </div>
+            <div class="sec sec-resuelto">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">✔</span><h4>ERRORES ANTERIORES VERIFICADOS COMO SOLUCIONADOS</h4></div>
+              <div class="sec-cont"><p><code>#3182</code> · 68: sin domicilio electrónico no se puede elegir la vía electrónica, y el aviso sale por el modal (PR <code>#831</code>). Parcial: falta la opción de carga del domicilio.</p><p><code>#3029</code> · 56. Aviso de salto: informa todos los huecos (PR <code>#832</code>).</p></div>
+            </div>
+            <div class="sec sec-pend">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">→</span><h4>PENDIENTES PARA CONTINUAR</h4></div>
+              <div class="sec-cont"><p><code>#3185</code> · 71: alta del organismo y exclusión de los comandos de depuración.</p><p><code>#3020</code> · 49: los 2 puntos de Esperados. <code>#3179</code> · 65: texto definitivo de la cédula, y cerrar <code>#3174</code> · 60.</p><p><code>#3182</code> · 68: opción para cargar el domicilio legal (depende de <code>#2789</code>). <code>#2907</code> · 21: correr el 20 Bis en el 231.</p><p>Responder las definiciones de <code>#2790</code>, <code>#3006</code>, <code>#2925</code>, <code>#2926</code>, <code>#2927</code> y <code>#2928</code>.</p><p>Definir si la Salida exige Conformado. Reunión del lunes 02/11.</p></div>
+            </div>
+            <div class="sec sec-obs">
+              <div class="sec-cab"><span class="sec-ico" aria-hidden="true">▢</span><h4>OBSERVACIONES</h4></div>
+              <div class="sec-cont"><p>Las pruebas se informaron el sábado 31/10 y cubren el 30 y 31/10. Se registran aquí porque los sábados no llevan jornada; no todos los resultados permiten separar el día exacto.</p><p>El resumen semanal de las 13:40 ART lista <code>#2862</code> como “a decidir”, aunque la tarea se había cerrado a las 13:09 ART. La descripción de <code>#3185</code> indica que los demás organismos fusionados se resuelven en la migración final.</p><p>Google Drive (carpeta Gonza-Marie): sin archivos nuevos o modificados en la jornada.</p></div>
             </div>
           </div>
         </article>
